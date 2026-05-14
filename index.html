@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Duck Mouse Pro Mobile</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: url("fundo.png") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Foto de perfil no canto superior esquerdo */
+    nav {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2vh;
+    }
+
+    nav img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 2px solid #66ccff;
+    }
+
+    /* Opções acima do rodapé */
+    .opcoes {
+      position: fixed;
+      bottom: 12vh; /* logo acima do rodapé */
+      width: 90%;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .opcao {
+      display: flex;
+      justify-content: center; /* centraliza horizontalmente */
+      align-items: center;     /* centraliza verticalmente */
+      background: rgba(0, 51, 102, 0.7);
+      padding: 15px;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 3.5vw;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+      gap: 12px; /* espaço entre texto e botão */
+    }
+
+    .opcao button {
+      background: #66ccff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 3.2vw;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .opcao button:hover {
+      background: #385ce0;
+      color: #001f3f;
+      font-weight: bold;
+    }
+
+    /* Rodapé translúcido responsivo */
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: rgba(3, 12, 20, 0.7);
+      color: #fff;
+      text-align: center;
+      padding: 2vh 2vw;
+      font-size: 3vw;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body>
+  <!-- Foto de perfil -->
+  <nav>
+    <img src="logo.png" alt="Foto de Perfil">
+  </nav>
+
+  <!-- Opções acima do rodapé -->
+  <div class="opcoes">
+    <div class="opcao">
+      <span>Não Ativado, Não é possível jogar</span>
+      <button onclick="window.location.href='ativar.html'">Ativar</button>
+    </div>
+    <div class="opcao">
+      <span>Permissões Necessárias</span>
+      <button onclick="window.location.href='ter.html'">Conceder</button>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer>
+    © 2026 Duck Mouse Pro | Desenvolvedor V&M GAMING
+  </footer>
+</body>
+</html>
